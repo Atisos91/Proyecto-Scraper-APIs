@@ -1,0 +1,8 @@
+Producto,Biggie_PrecioUnitario,Biggie_Disponible,Stock_PrecioUnitario,Stock_Disponible,Biggie_Total,Stock_Total,Mejor
+Leche Entera Lactolanda 1 Litro,6900.0,True,7700.0,True,6900.0,7700.0,Biggie
+Cafe Nescafe Tradicion 160 gramos,39850.0,True,39900.0,True,39850.0,39900.0,Biggie
+Edulcorante Chuker 250 ml,12000.0,True,16800.0,True,12000.0,16800.0,Biggie
+Pan Sandwich Salvado Pantodos 850 gramos,18900.0,True,18550.0,True,18900.0,18550.0,Stock
+Hamburguesa Carne Efege 6 unidades,12750.0,True,12750.0,True,12750.0,12750.0,Igual
+Atun Desmenuzado Al Agua Norte 170 gramos,8650.0,True,8300.0,True,8650.0,8300.0,Stock
+Huevo Yemita 12 unidades,12350.0,True,12700.0,True,12350.0,12700.0,Biggie
